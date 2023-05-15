@@ -24,5 +24,5 @@ An Amazing HD Resource pack. Much more realistic than Vanilla Textures!
 > Uses Normal maps. They work better on HD packs.
 
 ***
-#### If you don't see your Pack here, it's because I (ABUCKY0) didn't remember it off the top of my head at the time of writing! If you want it featured here, just make a Feature Request issue.
+If you don't see your Pack here, it's because I (ABUCKY0) didn't remember it off the top of my head at the time of writing! If you want it featured here, just make a Feature Request issue.
 
