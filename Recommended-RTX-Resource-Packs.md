@@ -20,9 +20,13 @@ A Vanilla+ Texture Pack that looks amazing, and builds on top of Vanilla for an 
 ***
 
 ### JG RTX
-An Amazing HD Resource pack. Much more realistic than Vanilla Textures!
+An Amazing HD RTX Resource pack. Much more realistic than Vanilla Textures!
 > Uses Normal maps. They work better on HD packs.
-
 ***
+### Luna HD
+An Amazing HD RTX Resource pack; heavily resembles vanilla textures but HD!
+***
+### Realsource RTX
+Another amazing HD RTX Resource Pack, has multiple versions!
 If you don't see your Pack here, it's because I (ABUCKY0) didn't remember it off the top of my head at the time of writing! If you want it featured here, just make a Feature Request issue.
 
