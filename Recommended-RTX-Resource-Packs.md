@@ -14,7 +14,7 @@ Another RTX pack that adds PBR to Vanilla Textures!
 
 ***
 
-### Lumen RTX
+### Prizma RTX
 A Vanilla+ Texture Pack that looks amazing, and builds on top of Vanilla for an amazing experience! 
 > Heightmaps and Normal maps are free for all!
 ***
